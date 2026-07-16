@@ -12,7 +12,9 @@ class TaskController extends Controller
      */
     public function index()
     {
-        $tasks = Task::all();
+        // Temporary for Azure demo - do not query the database
+        $tasks = collect([]);
+
         return view('tasks.index', compact('tasks'));
     }
 
